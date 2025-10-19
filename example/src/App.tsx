@@ -1,10 +1,10 @@
 import { View, StyleSheet } from 'react-native';
-import { FastPdfViewerView } from 'react-native-fast-pdf-viewer';
+import { FastPdfViewer } from 'react-native-fast-pdf-viewer';
 
 export default function App() {
   return (
     <View style={styles.container}>
-      <FastPdfViewerView color="#32a852" style={styles.box} />
+      <FastPdfViewer uri="https://PDF_URI.pdf" style={styles.box} />
     </View>
   );
 }
@@ -16,8 +16,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
   },
   box: {
-    width: 60,
-    height: 60,
-    marginVertical: 20,
+    width: '100%',
+    height: '100%',
   },
 });

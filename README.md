@@ -2,6 +2,10 @@
 
 Support For Fabic PDF
 
+## Example
+
+<img src="./example/example.png" width="300px"  height="300px" />
+
 ## Installation
 
 
@@ -14,24 +18,27 @@ npm install react-native-fast-pdf-viewer
 
 
 ```js
-import { FastPdfViewerView } from "react-native-fast-pdf-viewer";
+import { View, StyleSheet } from 'react-native';
+import { FastPdfViewer } from 'react-native-fast-pdf-viewer';
 
-// ...
+export default function App() {
+  return (
+    <View style={styles.container}>
+      <FastPdfViewer uri="https://PDF_URI.pdf" style={styles.box} />
+    </View>
+  );
+}
 
-<FastPdfViewerView color="tomato" />
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    alignItems: 'center',
+    justifyContent: 'center',
+  },
+  box: {
+    width: '100%',
+    height: '100%',
+  },
+});
+
 ```
-
-
-## Contributing
-
-- [Development workflow](CONTRIBUTING.md#development-workflow)
-- [Sending a pull request](CONTRIBUTING.md#sending-a-pull-request)
-- [Code of conduct](CODE_OF_CONDUCT.md)
-
-## License
-
-MIT
-
----
-
-Made with [create-react-native-library](https://github.com/callstack/react-native-builder-bob)
